@@ -6,6 +6,7 @@ AoWx = binary-patched community mod of Age of Wonders (1999, Delphi, no source).
 - Always: scan .reloc before overwriting code; PIC delta-trick for in-image addresses; check the game is not running before patching; never launch the game / grab the screen unasked.
 
 ## Index (active November work + standing references)
+- [Community fixes: cancel sound, tactical AI, aowDPlay log, Wine display](ai-cancel-sound-dplay-wine-fixes.md) — 12/28 ready-to-apply patch scripts for turn-end cancel click (AoWx.exe .xtut 0x639D00), Self Destruct self-cost & <=1/3 HP guard (AoWTCPCK 0x455100 + AoWEPACK 0x558BC4A0), ranged-obstacles enemy ranged danger (AoWTCPCK 0x455200), Dcpack startup SW_HIDE (0x55104744), plus aowDPlay multi-battle died: buffer overwrite Delphi fix notes
 - [aowx-project-overview](aowx-project-overview.md) — (laptop 9/18 version) house conventions; backups now in `<game>\backup\` via bakpath.py; patch the .dll never the .dpl; r+b in-place writes.
 - [aowint-toolkit-internals](aowint-toolkit-internals.md) — aowInt widget toolkit RE: offsets, VMTs, input dispatch.
 - [aowepack-ability-system](aowepack-ability-system.md) — (laptop 9/15 version) ability owners/data/level chain, item granting, once-per-day heal, Holy/Unholy Champion I-III + ranged; runtime-unit-copies…
